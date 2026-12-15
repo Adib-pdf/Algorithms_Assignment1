@@ -1,5 +1,7 @@
 # Algorithms Assignment 1 - Course Scheduling
 
+**Author:** Adib Abu Alazam
+
 ## Project Description
 
 This project implements three course scheduling
