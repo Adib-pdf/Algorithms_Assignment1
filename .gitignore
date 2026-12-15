@@ -1,0 +1,13 @@
+# Compiled executables
+/scheduler
+/tests
+
+# Debug files
+*.dSYM/
+*.o
+
+# VS Code settings
+.vscode/
+
+# macOS files
+.DS_Store

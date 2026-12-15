@@ -1,0 +1,11 @@
+COUNT
+1 10
+Algorithms 540 660 10
+ROOMS
+3
+1 Algorithms 540 660 10
+2 Databases 550 670 20
+3 Operating_Systems 560 680 30
+ENROLLMENTS
+1 30
+Operating_Systems 560 680 30
